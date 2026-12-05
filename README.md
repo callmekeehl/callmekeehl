@@ -12,7 +12,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=4000&color=BB00FF&center=true&vCenter=true&width=700&lines=Solve+the+problem.+Then,+write+the+code." alt="Typing SVG"/>
 </p>
 
-<h3 align="center">🚀 Fullstack Developer | Mobile & Web Enthusiast</h3>
+<h3 align="center">🚀 Fullstack Developer | Mobile & Web Enthusiast | 2D/3D Animator | Motion Designer </h3>
 
 ---
 
